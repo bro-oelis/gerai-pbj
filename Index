@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Sitodak</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden; /* Wajib: memotong bagian spanduk yang didorong ke atas */
+      background-color: #0f172a; /* Warna cadangan agar tidak kedip putih saat loading */
+    }
+
+    .pembungkus-gas {
+      position: relative;
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+    }
+
+    .iframe-gas {
+      position: absolute;
+      left: 0;
+      top: 0; /* Mendorong spanduk Google keluar dari layar atas */
+      width: 100%;
+      height: 100dvh; /* Menambah tinggi bawah agar layar tetap penuh */
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="pembungkus-gas">
+    <iframe 
+      class="iframe-gas" 
+      src="https://script.google.com/a/*/macros/s/AKfycbzAYK83cAEvR2ssyIA7oVffaYv_U4d8fDHM5MREMDN6VZM_XgFDT_X7Z2W9NgwLVfJ99A/exec"
+    </iframe>
+  </div>
+
+</body>
+</html>
